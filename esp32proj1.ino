@@ -11,8 +11,8 @@
 
 Adafruit_SSD1306 display(SCREEN_WIDTH, SCREEN_HEIGHT, &Wire, -1);
 
-const char* ssid = "Harsha_m35";
-const char* password = "Harsha124";
+const char* ssid = "Id";
+const char* password = "password";
 
 void setup() {
   Serial.begin(115200);
